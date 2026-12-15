@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: '/portfolio_faizaan/',
+  base: '/portfolio/',
   build: {
     target: "es2020",
     sourcemap: false,
